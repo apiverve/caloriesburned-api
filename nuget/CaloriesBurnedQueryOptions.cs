@@ -11,7 +11,7 @@ namespace APIVerve.API.CaloriesBurned
     public class CaloriesBurnedQueryOptions
     {
         /// <summary>
-        /// Activity to search for, e.g. running, biking, yoga or mowing lawn. Required unless code is given.
+        /// Activity to search for, e.g. running, biking, yoga or mowing lawn. Add a speed or pace (running 6 mph, cycling 25 km/h, running 9 min/mile) to get the entry for that speed. Required unless code is given.
         /// </summary>
         [JsonProperty("activity")]
         public string Activity { get; set; }
