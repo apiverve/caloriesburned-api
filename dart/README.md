@@ -1,6 +1,6 @@
 # Calories Burned API - Dart/Flutter Client
 
-Calories Burned estimates the energy any of 1,100+ activities uses, from running and cycling to gardening and office work. Search by name or Compendium code, pass body weight in kg or lb and a duration, and get calories per hour and in total with the MET value, its Compendium code and the intensity class. Personalise with age, sex and height or a measured RMR, or ask how long it takes to burn a calorie target.
+Calories Burned estimates the energy any of 1,100+ activities uses, from running and cycling to gardening and office work. Search by name or Compendium code, pass body weight in kg or lb and a duration, and get calories per hour and in total with the MET value, its Compendium code and the intensity class. Personalise with age, sex and height or a measured RMR, or ask how long it takes to burn a calorie target. Automated estimate; not medical advice.
 
 [![pub package](https://img.shields.io/pub/v/apiverve_caloriesburned.svg)](https://pub.dev/packages/apiverve_caloriesburned)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_caloriesburned: ^1.2.6
+  apiverve_caloriesburned: ^1.2.7
 ```
 
 Then run:

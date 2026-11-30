@@ -49,7 +49,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/caloriesburned?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [activity] - Activity to search for, e.g. running, biking, yoga or mowing lawn. Required unless code is given. [maxLength: 100]
+/// * [activity] - Activity to search for, e.g. running, biking, yoga or mowing lawn. Add a speed or pace (running 6 mph, cycling 25 km/h, running 9 min/mile) to get the entry for that speed. Required unless code is given. [maxLength: 100]
 /// * [code] - Five-digit Compendium activity code to look up directly, e.g. 12150. [minLength: 5, maxLength: 5]
 /// * [weight] - Body weight in kg (metric) or lb (imperial). Defaults to 70 kg. [min: 1, max: 1100]
 /// * [unit] - Unit system for weight and height: metric (kg, cm) or imperial (lb, in). Defaults to metric.
