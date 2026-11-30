@@ -7,7 +7,8 @@ info:
     Compendium code, pass body weight in kg or lb and a duration, and get
     calories per hour and in total with the MET value, its Compendium code and
     the intensity class. Personalise with age, sex and height or a measured RMR,
-    or ask how long it takes to burn a calorie target.
+    or ask how long it takes to burn a calorie target. Automated estimate; not
+    medical advice.
   termsOfService: https://apiverve.com/terms/
   contact:
     name: APIVerve Support
@@ -36,7 +37,9 @@ paths:
           required: false
           description: >-
             Activity to search for, e.g. running, biking, yoga or mowing lawn.
-            Required unless code is given.
+            Add a speed or pace (running 6 mph, cycling 25 km/h, running 9
+            min/mile) to get the entry for that speed. Required unless code is
+            given.
           example: running
         - name: code
           in: query
